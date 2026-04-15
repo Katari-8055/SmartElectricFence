@@ -102,5 +102,5 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 ## 🤝 Credits
 
-- **Software & UI/UX**: Developed with ❤️ by Antigravity
-- **Hardware Assembly**: Electrical components assembled by **Balram Dhaker**
+- **Software & UI/UX**: Developed with ❤️ by **Katari**
+- **Hardware Assembly**: Electrical components assembled by **Balram Dhaker** & **Manjeet**
